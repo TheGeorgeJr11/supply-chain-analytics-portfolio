@@ -1,0 +1,5 @@
+supplier_id,supplier_name,unit_cost,orders_placed,orders_delivered,on_time_deliveries,units_received,defective_units,average_lead_time_days
+S001,Alpha Supplies,10,100,97,95,10000,100,5
+S002,Beta Trading,9,100,91,81,10000,800,7
+S003,Gamma Industries,11,100,99,98,10000,200,4
+S004,Delta Distribution,12,100,96,91,10000,300,6
