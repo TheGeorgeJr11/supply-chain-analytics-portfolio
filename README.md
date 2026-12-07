@@ -1,4 +1,5 @@
 # Supply Chain Analytics Toolkit
+[![Python Tests](https://github.com/TheGeorgeJr11/supply-chain-analytics-portfolio/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/TheGeorgeJr11/supply-chain-analytics-portfolio/actions/workflows/tests.yml)
 
 A Python-based decision-support toolkit for inventory planning, warehouse operations, demand forecasting and procurement. It translates supply chain management concepts into reusable calculations, with an interactive command-line interface, synthetic datasets and automated tests.
 
@@ -18,7 +19,11 @@ A Python-based decision-support toolkit for inventory planning, warehouse operat
 
 ## Quick start
 
-Requires Python 3.10 or later (the implementation uses standard-library functionality; earlier versions have not been assessed). Developed in Visual Studio Code using Git and GitHub. No external Python packages are required.
+Compatible with Python 3.10, 3.11, 3.12, 3.13 and 3.14, verified through GitHub Actions on Ubuntu Linux.
+
+All 270 automated tests passed across all five Python versions, representing 1,350 successful test executions.
+
+Developed in Visual Studio Code using Git and GitHub. No external Python packages are required.
 
 Open a terminal in the repository directory and run:
 
@@ -288,3 +293,24 @@ All seven analytical modules and the unified command-line interface are implemen
 The project is released under the [MIT Licence](LICENSE).
 
 [View the public GitHub repository](https://github.com/TheGeorgeJr11/supply-chain-analytics-portfolio).
+## Application demonstrations
+
+The following screenshots show actual application output using synthetic sample datasets.
+
+### Main application menu
+
+Access all seven analytical modules through a unified command-line interface.
+
+![Supply Chain Analytics Toolkit main menu](screenshots/main-menu.png)
+
+### Warehouse KPI analysis
+
+Evaluate warehouse productivity, dispatch performance, picking accuracy, order fulfilment and labour costs.
+
+![Warehouse KPI analysis results](screenshots/warehouse-kpi.png)
+
+### Supplier performance analysis
+
+Compare suppliers using weighted criteria covering cost, delivery, quality, lead time and fulfilment.
+
+![Supplier performance analysis results](screenshots/supplier-performance.png)
